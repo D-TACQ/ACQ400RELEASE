@@ -1,3 +1,6 @@
+-- RELEASE acq400-811-20261214121101 --
+Reduced number of forking short-term processes
+Add fix for AO set bug introduced by rel 809 AO DC trigger
 -- RELEASE acq400-810-20261102104449 --
 Add fix in ESW and FPGA for acq426 ADC conv time
 -- RELEASE acq400-809-20261102104449 --
