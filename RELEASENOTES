@@ -1,3 +1,5 @@
+-- RELEASE acq400-812-20261218164004 --
+Fixed RDIS bug with certain modules e.g. ACQ437
 -- RELEASE acq400-811-20261214121101 --
 Reduced number of forking short-term processes
 Add fix for AO set bug introduced by rel 809 AO DC trigger
